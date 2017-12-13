@@ -6,7 +6,7 @@ This page explains, what you can find in the `uspace/drv/bus/usb/xhci` directory
 <dt>hc.h, hc.c</dt>
 <dd>Main implementation of HC driver. Contains generic code such as HC initialization, IRQ handling, scheduling. In general, contains code that did'nt fit anywhere more specific.</dd>
 <dt>bus.h, bus.c</dt>
-<dd>Implementation of [[bus operations|libusbhost-refactoring]]. Contains code to handle device add (enumeration) or removal.</dd>
+<dd>Implementation of [[bus operations|Refactoring-of-libusbhost]]. Contains code to handle device add (enumeration) or removal.</dd>
 <dt>commands.h, commands.c</dt>
 <dd>xHCI defines both direct register writing and commands written on a ring for communication with the host. These files create a thin abstraction for placing commands on the command ring and accessing the result.</dd>
 <dt>endpoint.h, endpoint.c</dt>
