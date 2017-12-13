@@ -1,6 +1,6 @@
 The HelUSB3 project is a _Software project_ at the Faculty of Mathematics and Physics, Charles University in Prague. Our goal was to extend the implementation of HelenOS with the following features (taken from the project assignment):
 
-* Implement driver for xHCI USB host controllers
+* [[Implement driver for xHCI USB host controllers|Structure-of-XHCI-driver]]
    * Support for transfer speeds according to USB 1.0, 1.1, 2.0 and 3.0
    * Enumerating devices on USB 3.0 and passing them to the Device Driver Framework (to run the device drivers)
    * Retaining compatibility with already implemented HCs (OHCI, UHCI, EHCI)
