@@ -14,5 +14,7 @@ The HelUSB3 project is a _Software project_ at the Faculty of Mathematics and Ph
    * Implement new USB device drivers
    * Finish USB bandwidth management (stubs in USB 2.0 speeds)
    * Debug drivers on another platforms
+* Refactor related code to better suit our needs
+
 
 This wiki shall serve as a documentation-in-development.
