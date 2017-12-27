@@ -25,17 +25,17 @@ This section explains what you can find in the `uspace/app/tmon` directory.
 
 <dl>
 <dt>main.c</dt>
-<dd></dd>
-<dt>resolve.h, resolve.c</dt>
-<dd></dd>
-<dt>tf.h, tf.c</dt>
-<dd></dd>
-<dt>burst_tests.c</dt>
-<dd></dd>
-<dt>list.c</dt>
-<dd></dd>
+<dd>Main entry point, command selection and usage string.</dd>
 <dt>commands.h</dt>
-<dd></dd>
+<dd>Executable commands.</dd>
+<dt>list.c</dt>
+<dd>Implementation of the `list` command.</dd>
+<dt>tf.h, tf.c</dt>
+<dd>Testing framework, common code for all `test-*` commands.</dd>
+<dt>resolve.h, resolve.c</dt>
+<dd>Resolving DDF device from string using devman's IPC interface.</dd>
+<dt>burst_tests.c</dt>
+<dd>Implementation of burst tests.</dd>
 </dl>
 
 ## Usage
