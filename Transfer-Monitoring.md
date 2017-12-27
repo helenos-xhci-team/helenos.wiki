@@ -20,4 +20,23 @@ The subsystem is composed of three parts:
 > TODO @petrmanek
 
 # Frontend
-> TODO @petrmanek
+## Structure
+This section explains what you can find in the `uspace/app/tmon` directory.
+
+<dl>
+<dt>main.c</dt>
+<dd></dd>
+<dt>resolve.h, resolve.c</dt>
+<dd></dd>
+<dt>tf.h, tf.c</dt>
+<dd></dd>
+<dt>burst_tests.c</dt>
+<dd></dd>
+<dt>list.c</dt>
+<dd></dd>
+<dt>commands.h</dt>
+<dd></dd>
+</dl>
+
+## Usage
+TODO
