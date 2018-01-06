@@ -6,8 +6,8 @@ The HelUSB3 project is a _Software project_ at the Faculty of Mathematics and Ph
    * Retaining compatibility with already implemented HCs (OHCI, UHCI, EHCI)
    * Retaining device driver independence on the HC implementation
    * Tested in QEMU and with NEC Renesas uPD720200
-* Implement explicit USB device disconnect (both expected and unexpected)
-* Implement isochronous transfer mode
+* [[Implement USB device disconnect (both expected and unexpected)|Device-Disconnect]
+* [[Implement isochronous transfer mode|Isochronous]]
 * Optionally subset of following:
    * USB Power management
    * Test with more HCs: Intel Sunrise Point-H, controllers present in kits/SoCs like BeagleBoard, BeagleBone, Raspberry Pi
