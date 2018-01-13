@@ -11,8 +11,8 @@ The HelUSB3 project is a _Software project_ at the Faculty of Mathematics and Ph
 * Optionally subset of following:
    * USB Power management
    * Test with more HCs: Intel Sunrise Point-H, controllers present in kits/SoCs like BeagleBoard, BeagleBone, Raspberry Pi
-   * Implement new USB device drivers
-   * Finish USB bandwidth management (stubs in USB 2.0 speeds)
+   * [[Implement new USB device drivers|Things-we-did-that-do-not-deserve-a-page-on-their-own#usb-tablet]]
+   * [[Finish USB bandwidth management (stubs in USB 2.0 speeds)|Things-we-did-that-do-not-deserve-a-page-on-their-own#usb-2-bandwidth-accounting]]
    * Debug drivers on another platforms
 * Refactor related code to better suit our needs
 
