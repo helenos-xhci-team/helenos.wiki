@@ -39,4 +39,39 @@ Lastly, the API was extended with the `usb_polling_join()` function, which close
 Furthermore, the exposure of internal polling parameters now gives device drivers more creativity in their approach to polling. For instance, drivers can now inquire about the state of the polling fibril without the need to have a private flag maintained by their polling callbacks. The drivers can also change polling parameters such as request size or polling delay mid-flight, which is a more flexible approach than to stop polling, change parameters and then start polling again (note that stopping polling at will was not supported by the previous implementation without generating actual errors from the hardware device).
 
 
+## Minimal Example
+```c
+static usb_polling_t polling;
+static uint8_t buffer[13];
 
+static bool callback(usb_device_t *dev, uint8_t *buffer, size_t size, void *arg)
+{
+    printf("Have data!/n");
+
+    // Return true if we wish to continue polling.
+    return true;
+}
+
+static void demo()
+{
+    // Initialize.
+    usb_polling_init(&polling);
+
+    // Configure.
+    polling.device = /* some usb_device_t here */;
+    polling.ep_mapping = /* some interrupt(in) endpoint of the device */;
+    polling.buffer = buffer;
+    polling.request_size = sizeof(buffer);
+    polling.on_data = callback;
+
+    // Start polling.
+    usb_polling_start(&polling);
+
+    // Sleep synchronously for a while.
+    async_usleep(10000);
+
+    // End polling and clean up.
+    usb_polling_join(&polling);
+    usb_polling_fini(&polling);
+}
+```
