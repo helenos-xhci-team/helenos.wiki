@@ -20,6 +20,10 @@ When we have these structures, we can use them to pass iformation to functions i
 
 Previously, usb_transfer_batch was a structure which was created inside libusbhost for every transfer. Every single driver then allocated their own structure for keeping transfer-related information - at least the pointers to DMA buffers. Now, transfer batches can be also inherited and are created by the bus implementation.
 
+Together with the refactored bus, the in-memory structures common to all HC drivers can be seen on following diagram, which is an example of how XHCI uses it. Older HC drivers might not need some features, thus do not extend some structures.
+
+![](https://github.com/helenos-xhci-team/docs/blob/master/img/hcd-memory-structures.svg)
+
 Also, we reduced the confusion around completion codes and callbacks. Now, there is just one callback, which is called after the transfer is completed, and is given the error code and number of transfered bytes.
 
 # DDF interface restructuralization
