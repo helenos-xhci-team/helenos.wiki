@@ -15,6 +15,8 @@ This page explains, what you can find in the `uspace/drv/bus/usb/xhci` directory
 <dd>Roothub operation. XHCI, on contrary to older HC drivers, does not use a virtual roothub. Roothub in XHCI simply requires special handling.</dd>
 <dt>scratchpad.h, scratchpad.c</dt>
 <dd>Allocation and deallocation of scratchpad buffers.</dd>
+<dt>streams.h, streams.c</dt>
+<dd>Setup of bulk stream contexts.</dd>
 <dt>transfers.h, transfers.c</dt>
 <dd>Scheduling of transfers and specifics of different transfer types.</dd>
 <dt>trb_ring.h, trb_ring.c</dt>
