@@ -1,6 +1,6 @@
-To demonstrate and benchmark performance of the XHCI stack, a proprietary subsystem has been implemented in HelenOS. The primary function of this subsystem is to communicate with a custom QEMU USB device over arbitrary endpoints and provide statistical information related to the communication. This way, it can be used to verify the correctness of message transmission, experiment with synchronization and to measure performance indicators.
+To demonstrate and benchmark performance of the xHCI stack, a proprietary subsystem has been implemented in HelenOS. The primary function of this subsystem is to communicate with a custom QEMU USB device over arbitrary endpoints and provide statistical information related to the communication. This way, it can be used to verify the correctness of message transmission, experiment with synchronization and to measure performance indicators.
 
-In addition, since the subsystem is built on top of the USB device driver framework and has no XHCI-specific requirements, it can be also used to compare parameters of the XHCI stack with its predecessors.
+In addition, since the subsystem is built on top of the USB device driver framework and has no xHCI-specific requirements, it can be also used to compare parameters of the xHCI stack with its predecessors.
 
 The subsystem is composed of three parts:
 
@@ -16,7 +16,7 @@ The subsystem is composed of three parts:
 # QEMU Device
 ## Overview
 The `usb-tmon` virtual device is a diagnostic class USB device created in order to easily test the functionality
-of the XHCI stack. It contains two sets of endpoints, each of which contains six endpoints (one for each
+of the xHCI stack. It contains two sets of endpoints, each of which contains six endpoints (one for each
 transfer direction for each type of transfer - i.e. interrupt, bulk and isochronous). The first set of endpoints
 (0x1 - 0x6) only monitors the size of the data it receives or sends but does not perform any check for validity
 when it receives data nor does it actually send any data back (it only tells QEMU to use its buffer as it is as
