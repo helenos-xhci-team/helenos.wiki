@@ -77,7 +77,8 @@ most of the structure definitions and function declarations that might be needed
 
 ## Usage
 In a running instance of QEMU, one can press the `C-A-2` key combination to switch to the monitor in which they
-can type `device_add usb-tmon` to attach a new `usb-tmon` device. To have QEMU start with `usb-tmon` attached, they
+can type `device_add usb-tmon` to attach a new `usb-tmon` device (it is possible to redirect the monitor to QEMU's
+standard IO by adding `-monitor stdio`to its startup command). To have QEMU start with `usb-tmon` attached, they
 may add `-device usb-tmon` to their QEMU startup command.
 
 # Driver
